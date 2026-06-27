@@ -1,0 +1,8 @@
+{
+  "name": "Cricket Live & Fantasy Gaming Hub",
+  "description": "A feature-rich cricket gaming app featuring live scores, dynamic ball-by-ball simulation, budget-based fantasy team builder with live point tracking, AI commentary, active fan chat with simulated supporters, detailed offline player stats, and customizable live notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
